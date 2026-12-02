@@ -5,7 +5,7 @@
   "mandatory": false,
   "minSupportedVersion": "4.0.0",
   "storeProductId": "9N371MQB4BS7",
-  "msStoreUrl": "https://apps.microsoft.com/detail/9N371MQB4BS7?mode=direct",
+  "msStoreUrl": "https://apps.microsoft.com/detail/9N371MQB4BS7?mode=full",
   "changelog": [
     "Compact Overlay, Lower Memory & Instant Visibility: Fixed Windows overlay opacity initialization for immediate Store/setup visibility, eliminated hover resize/redraw glitching, and trimmed idle WebView2 footprint.",
     "Single-Instance & Ctrl+Hover Click-Through: Enforced single-instance locking and fixed OS-level Ctrl+Hover click-through (instant fade/passthrough even when unfocused, clean release restoration, and text-input protection).",
@@ -14,7 +14,7 @@
   ],
   "platforms": {
     "ms-store": {
-      "url": "https://apps.microsoft.com/detail/9N371MQB4BS7?mode=direct",
+      "url": "https://apps.microsoft.com/detail/9N371MQB4BS7?mode=full",
       "productId": "9N371MQB4BS7",
       "installerType": "msix"
     },

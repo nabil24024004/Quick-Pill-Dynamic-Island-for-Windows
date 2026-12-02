@@ -5,9 +5,9 @@
 export default function MicrosoftStoreBadge({
   id,
   className = '',
-  productId = '9n371mqb4bs7',
+  productId = '9N371MQB4BS7',
   productName = 'Quick Pill',
-  windowMode = 'direct',
+  windowMode = 'full',
   theme = 'auto',
   size = 'large',
   language = 'en-us',

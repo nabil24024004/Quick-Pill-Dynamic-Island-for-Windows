@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.1.1",
     "framer-motion": "^11.11.0",
     "gsap": "^3.12.5",
     "lucide-react": "^0.400.0",

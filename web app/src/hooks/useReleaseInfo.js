@@ -5,7 +5,7 @@ const DEFAULT_RELEASE = {
   name: 'Quick Pill 6.1.1',
   releaseDate: '2026-11-16',
   storeProductId: '9N371MQB4BS7',
-  msStoreUrl: 'https://apps.microsoft.com/detail/9N371MQB4BS7?mode=direct',
+  msStoreUrl: 'https://apps.microsoft.com/detail/9N371MQB4BS7?mode=full',
   changelog: [
     'Compact Overlay, Lower Memory & Instant Visibility: Fixed Windows overlay opacity initialization for immediate Store/setup visibility, eliminated hover resize/redraw glitching, and trimmed idle WebView2 footprint.',
     'Single-Instance & Ctrl+Hover Click-Through: Enforced single-instance locking and fixed OS-level Ctrl+Hover click-through (instant fade/passthrough even when unfocused, clean release restoration, and text-input protection).',
@@ -75,7 +75,7 @@ export function useReleaseInfo() {
   const linuxRpmUrl = releaseInfo.platforms?.['linux-rpm']?.url || DEFAULT_RELEASE.platforms['linux-rpm'].url;
   const storeProductId = (releaseInfo.storeProductId || releaseInfo.platforms?.['ms-store']?.productId || '').trim();
   const msStoreUrl = storeProductId
-    ? `https://apps.microsoft.com/detail/${storeProductId}?mode=direct`
+    ? `https://apps.microsoft.com/detail/${storeProductId}?mode=full`
     : (releaseInfo.msStoreUrl || releaseInfo.platforms?.['ms-store']?.url || DEFAULT_RELEASE.msStoreUrl);
 
   return {

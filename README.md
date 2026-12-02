@@ -12,7 +12,7 @@
 
   <!-- Primary Download & Microsoft Store CTAs -->
   <p align="center">
-    <a href="https://apps.microsoft.com/detail/9n371mqb4bs7?mode=direct&hl=en-us">
+    <a href="https://apps.microsoft.com/detail/9N371MQB4BS7?mode=full&hl=en-us">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/ms-store-light.svg" />
         <img src="assets/ms-store-dark.svg" alt="Get Quick Pill from Microsoft Store" height="64" />
@@ -33,7 +33,7 @@
 
   <!-- Status & Action Badges (Image 2 Style - for-the-badge) -->
   <p align="center">
-    <a href="https://apps.microsoft.com/detail/9N371MQB4BS7?mode=direct"><img src="https://img.shields.io/badge/MICROSOFT_STORE-9N371MQB4BS7-0078D7?style=for-the-badge&logo=microsoftstore&logoColor=white" alt="Microsoft Store" /></a>
+    <a href="https://apps.microsoft.com/detail/9N371MQB4BS7?mode=full"><img src="https://img.shields.io/badge/MICROSOFT_STORE-9N371MQB4BS7-0078D7?style=for-the-badge&logo=microsoftstore&logoColor=white" alt="Microsoft Store" /></a>
     <a href="https://pub-ec47b1fa4cbf4c5ba82408a738fb69d3.r2.dev/QuickPill-Windows-v6.1.1-Setup.exe"><img src="https://img.shields.io/badge/DESKTOP_APP-DOWNLOAD_NOW-0078D7?style=for-the-badge&logo=windows&logoColor=white" alt="Desktop App Download Now" /></a>
     <a href="https://github.com/nabil24024004/Quick-Pill-Dynamic-Island-for-Windows/releases"><img src="https://img.shields.io/badge/RELEASE-V6.1.1-0078D7?style=for-the-badge&logo=github&logoColor=white" alt="Release v6.1.1" /></a>
     <a href="https://github.com/nabil24024004/Quick-Pill-Dynamic-Island-for-Windows/pulls"><img src="https://img.shields.io/badge/PRS-WELCOME-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="PRs Welcome" /></a>
@@ -148,7 +148,7 @@ Quick Pill features zero-latency global keyboard navigation. All shortcuts use `
 ## 📥 Installation
 
 ### Option 1: Microsoft Store (Recommended — Smart App Control Ready)
-1. Install directly from the **[Microsoft Store (`9N371MQB4BS7`)](https://apps.microsoft.com/detail/9N371MQB4BS7?mode=direct)**.
+1. Install directly from the **[Microsoft Store (`9N371MQB4BS7`)](https://apps.microsoft.com/detail/9N371MQB4BS7?mode=full)**.
 2. Microsoft Store packages are cryptographically signed by Microsoft, passing Windows 11 **Smart App Control** and SmartScreen cleanly without security prompts.
 3. Updates and launch-on-startup are managed natively through Windows & Microsoft Store.
 

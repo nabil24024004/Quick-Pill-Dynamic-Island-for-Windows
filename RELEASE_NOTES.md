@@ -2,7 +2,7 @@
 
 > **Release Date:** November 16, 2026  
 > **Target OS:** Windows 10 & 11 (64-bit) · Linux x64 (X11 & Wayland)  
-> **Microsoft Store ID:** `9N371MQB4BS7` ([Store Listing](https://apps.microsoft.com/detail/9N371MQB4BS7?mode=direct))  
+> **Microsoft Store ID:** `9N371MQB4BS7` ([Store Listing](https://apps.microsoft.com/detail/9N371MQB4BS7?mode=full))  
 > **NSIS Installer:** `QuickPill-Windows-v6.1.1-Setup.exe` *(NSIS bundle output: `Quick Pill_6.1.1_x64-setup.exe`)*  
 > **Microsoft Store Package:** `QuickPill_6.1.1_x64.msix`  
 > **Linux Packages (via VM / `scripts/build-linux.sh --clean`):** `QuickPill-Linux-v6.1.1.AppImage`, `QuickPill-Linux-v6.1.1.deb`, `QuickPill-Linux-v6.1.1.rpm`  
@@ -47,6 +47,6 @@
 
 ## 📥 Installation & Upgrade
 
-1. **Microsoft Store (Recommended — Smart App Control Ready):** Install directly from the **[Microsoft Store (`9N371MQB4BS7`)](https://apps.microsoft.com/detail/9N371MQB4BS7?mode=direct)**.
+1. **Microsoft Store (Recommended — Smart App Control Ready):** Install directly from the **[Microsoft Store (`9N371MQB4BS7`)](https://apps.microsoft.com/detail/9N371MQB4BS7?mode=full)**.
 2. **Direct Setup (`.exe`):** Download **`QuickPill-Windows-v6.1.1-Setup.exe`** from the [Release Asset](https://pub-ec47b1fa4cbf4c5ba82408a738fb69d3.r2.dev/QuickPill-Windows-v6.1.1-Setup.exe) or [GitHub Releases](https://github.com/nabil24024004/Quick-Pill-Dynamic-Island-for-Windows/releases). Existing settings, pinned workspaces, notes, and preferences migrate cleanly.
 3. **Linux (`.AppImage`, `.deb`, `.rpm`):** Build locally in the VM via `bash scripts/build-linux.sh --clean` or download the Linux packages from [GitHub Releases](https://github.com/nabil24024004/Quick-Pill-Dynamic-Island-for-Windows/releases).

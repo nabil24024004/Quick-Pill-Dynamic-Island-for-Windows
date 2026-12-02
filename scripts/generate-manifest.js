@@ -140,7 +140,7 @@ function main() {
     ''
   ).trim();
   const msStoreUrl = storeProductId
-    ? `https://apps.microsoft.com/detail/${storeProductId}?mode=direct`
+    ? `https://apps.microsoft.com/detail/${storeProductId}?mode=full`
     : (storeConfig.storeUrlFallback || existing.msStoreUrl || 'https://apps.microsoft.com/search?query=Quick+Pill');
 
   const platforms = { ...existingPlatforms };
